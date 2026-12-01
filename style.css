@@ -1,7 +1,7 @@
 body {
   font-size: 16px;
   font-family: 'Source Sans Pro', sans-serif;
-  padding-top: 215px;
+  padding-top: 250px;
 }
 
 html {
@@ -54,7 +54,7 @@ h2 {
 }
 
 h2.scroll-title {
-  scroll-margin-top: 215px;
+  scroll-margin-top: 250px;
 }
 
 h3 {
@@ -124,10 +124,13 @@ details[open] summary {
 .dates-table { width: 500px; max-width: 100%; }
 .dates-table th { width: 200px; font-weight: bold; text-align: left; padding-right: 12px; }
 .dates-table td, .dates-table th { vertical-align: top; padding-bottom: 4px; }
+.organizers-table { width: 600px; max-width: 100%; }
+.organizers-table td { vertical-align: top; padding-bottom: 4px; }
+.organizers-table td:first-child { width: 200px; padding-right: 12px; }
 .site-footer { margin: 35px 0 20px; padding-top: 15px; border-top: 1px solid #B5BEC5; font-size: 14px; }
 @media screen and (min-width: 992px) and (max-width: 1199px) {
-  body { padding-top: 240px; }
-  h2.scroll-title { scroll-margin-top: 240px; }
+  body { padding-top: 275px; }
+  h2.scroll-title { scroll-margin-top: 275px; }
 }
 @media screen and (max-width: 991px) {
   body { padding-top: 0; }
